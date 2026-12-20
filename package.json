@@ -15,6 +15,9 @@
   "allowScripts": {
     "puppeteer@25.16.0": true
   },
+  "overrides": {
+    "ws": "^8.23.0"
+  },
   "name": "jsonresumemarmits",
   "version": "2.0.0",
   "main": "index.js",
